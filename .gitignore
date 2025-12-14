@@ -1,0 +1,22 @@
+# Node modules and build output
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+wrangler-default.toml
+*.local
+.cache
+output/
+coverage/
+.vscode/
+.idea/
+*.tsbuildinfo
+netlify.toml
+
+# Sensitive files
+.env
+*.pem
+.wrangler/
+wrangler.toml
+.env.example
